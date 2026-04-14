@@ -20,8 +20,17 @@
 
 ---
 
-- $\color{#FF0000}{Beperk niet-gebruikt JavaScript - Geschatte besparingen van 564 KiB}$
+- $\color{#FF0000}{Beperk niet-gebruikt-JavaScript - Geschatte-besparingen-van-564 KiB}$
 > Lighthouse geeft aan dat niet gebruikte JavaScript beter niet gebruikt kunnen worden, en ook dat het laden van script uitgesteld kunnen worden totdat ze nodig zijn om minder bytes in gebruikt te laten nemen.
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{Beperk-niet-gebruikte-css-Geschatte-besparingen-van-60-KiB}$
+> Beperk de regels uit de stylesheet die niet gebruikt worden en stel css uit die niet gebruikt wordt zodat er minder bytes verbruikt worden door netwerkactiviteit.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
 
