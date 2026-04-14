@@ -34,3 +34,7 @@
 
 ---
 
+- $\color{#FF0000}{Pagina-heeft-herstel-van-Back-Forward-Cache-voorkomen-1-oorzaak-van-fout}$
+> De navigaties worden uitgevoerd als je teruggaat van een pagina of vooruit gaat. Door middel van een Back-Forward cache (bfcache) kan dit gaan versnellen.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/bf-cache?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
