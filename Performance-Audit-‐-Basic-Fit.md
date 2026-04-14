@@ -38,3 +38,10 @@
 > De navigaties worden uitgevoerd als je teruggaat van een pagina of vooruit gaat. Door middel van een Back-Forward cache (bfcache) kan dit gaan versnellen.
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/bf-cache?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{Afbeeldingselementen-hebben-geen-expliciete-width-en-height}$
+> Er zijn geen expliciete breedtes en hoogtes aangegeven voor de afbeeldingen waardoor er opmaakverschuivingen ontstaan.
+
+[Bron](https://web.dev/articles/optimize-cls?utm_source=lighthouse&utm_medium=devtools#images_without_dimensions) om dit te kunnen verhelpen.
