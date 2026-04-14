@@ -52,3 +52,25 @@
 > Netwerk payloads verminderen zodat gebruikers minder hoeven te betalen en wachten.
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+### Passed Audits
+
+- $\color{#00FF00}{Vertraging-van-documentverzoek}$
+> We website vermijdt omleidingen waardoor de gebruiker sneller op de website komt.
+> Server reageert snel (67 ms waargenomen)
+> Past tekstcompressie toe
+
+---
+
+- $\color{#00FF00}{DOM-grootte-optimaliseren}$
+
+- $\color{#00FF00}{Gedupliceerd-JavaScript}$
+
+- $\color{#00FF00}{Lettertypeweergave}$
+
+- $\color{#00FF00}{Lettertypeweergave}$
+
+
+
