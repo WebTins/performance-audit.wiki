@@ -6,21 +6,21 @@
 
 ### Diagnostics
 
-- $\color{#FF0000}{Verkort de JavaScript-uitvoeringstijd - 2,2 s}$
+- $\color{#FF0000}{Verkort-de-JavaScript-uitvoeringstijd - 2,2 s}$
 > Lighthouse geeft aan dat er te lang over wordt gedaan van het compileren en uitvoeren van JS. Het leveren van kleinere JS-payloads kan hierbij verbeteren.
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/bootup-time?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
 
 ---
 
-- $\color{#FF0000}{Primaire threadbewerkingen minimaliseren - 4,0 s}$
+- $\color{#FF0000}{Primaire-threadbewerkingen-minimaliseren - 4,0 s}$
 > Tijd verminderen van het compileren en uitvoeren van JS
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunenn verhelpen
 
 ---
 
-- $\color{#FF0000}{Beperk niet-gebruikt-JavaScript - Geschatte-besparingen-van-564 KiB}$
+- $\color{#FF0000}{Beperk-niet-gebruikt-JavaScript - Geschatte-besparingen-van-564 KiB}$
 > Lighthouse geeft aan dat niet gebruikte JavaScript beter niet gebruikt kunnen worden, en ook dat het laden van script uitgesteld kunnen worden totdat ze nodig zijn om minder bytes in gebruikt te laten nemen.
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
@@ -45,3 +45,10 @@
 > Er zijn geen expliciete breedtes en hoogtes aangegeven voor de afbeeldingen waardoor er opmaakverschuivingen ontstaan.
 
 [Bron](https://web.dev/articles/optimize-cls?utm_source=lighthouse&utm_medium=devtools#images_without_dimensions) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{Vermijd-enorme-netwerkpayloads-Totale-grootte-was-3.742-KiB}$
+> Netwerk payloads verminderen zodat gebruikers minder hoeven te betalen en wachten.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
