@@ -1,0 +1,27 @@
+# Basic fit
+
+### Lighthouse test score
+
+<img width="611" height="511" alt="image" src="https://github.com/user-attachments/assets/709ecc54-1619-4bb2-9fc0-0ba196474c65" />
+
+### Diagnostics
+
+- $\color{#FF0000}{Verkort de JavaScript-uitvoeringstijd - 2,2 s}$
+> Lighthouse geeft aan dat er te lang over wordt gedaan van het compileren en uitvoeren van JS. Het leveren van kleinere JS-payloads kan hierbij verbeteren.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/bootup-time?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{Primaire threadbewerkingen minimaliseren - 4,0 s}$
+> Tijd verminderen van het compileren en uitvoeren van JS
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunenn verhelpen
+
+---
+
+- $\color{#FF0000}{Beperk niet-gebruikt JavaScript - Geschatte besparingen van 564 KiB}$
+> Lighthouse geeft aan dat niet gebruikte JavaScript beter niet gebruikt kunnen worden, en ook dat het laden van script uitgesteld kunnen worden totdat ze nodig zijn om minder bytes in gebruikt te laten nemen.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
