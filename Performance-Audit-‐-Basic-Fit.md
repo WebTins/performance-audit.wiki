@@ -70,7 +70,12 @@
 
 - $\color{#00FF00}{Lettertypeweergave}$
 
-- $\color{#00FF00}{Lettertypeweergave}$
+- $\color{#00FF00}{Gedwongen-dynamische-aanpassing}$
 
+- $\color{#00FF00}{Moderne HTTP}$
 
+- $\color{#00FF00}{Kijkvenster optimaliseren voor mobiel}$
 
+- $\color{#00FF00}{Verklein de css}$
+
+- $\color{#00FF00}{Verklein JavaScript}$
