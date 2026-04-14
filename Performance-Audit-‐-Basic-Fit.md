@@ -4,6 +4,10 @@
 
 <img width="611" height="511" alt="image" src="https://github.com/user-attachments/assets/709ecc54-1619-4bb2-9fc0-0ba196474c65" />
 
+---
+
+## Mobile
+
 ### Diagnostics
 
 - $\color{#FF0000}{Verkort-de-JavaScript-uitvoeringstijd - 2,2 s}$
@@ -79,3 +83,8 @@
 - $\color{#00FF00}{Verklein de css}$
 
 - $\color{#00FF00}{Verklein JavaScript}$
+
+---
+
+## Desktop
+
