@@ -88,3 +88,9 @@
 
 ## Desktop
 
+### Diagnostics
+
+- $\color{#FF0000}{Reduce-unused-JavaScript-Est-savings-of-476-KiB}$
+> Verminder ongebruikte JavaScript en stel het laden van scripts uit totdat ze nodig zijn om het aantal bytes te verlagen dat door netwerkactiviteit wordt verbruikt.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
