@@ -94,3 +94,31 @@
 > Verminder ongebruikte JavaScript en stel het laden van scripts uit totdat ze nodig zijn om het aantal bytes te verlagen dat door netwerkactiviteit wordt verbruikt.
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/unused-javascript?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{RPage-prevented-back/forward-cache-restoration-1-failure-reason}$
+> Navigaties gebeuren wanneer je teruggaat naar de vorige pagina of weer vooruit. De back/forward cache (bfcache) kan deze retournavigaties versnellen.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/bf-cache?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{Afbeeldingselementen-hebben-geen-expliciete-width-en-height}$
+> Er zijn geen expliciete breedtes en hoogtes aangegeven voor de afbeeldingen waardoor er opmaakverschuivingen ontstaan.
+
+[Bron](https://web.dev/articles/optimize-cls?utm_source=lighthouse&utm_medium=devtools#images_without_dimensions) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{Beperk-niet-gebruikte-css-Geschatte-besparingen-van-60-KiB}$
+> Beperk de regels uit de stylesheet die niet gebruikt worden en stel css uit die niet gebruikt wordt zodat er minder bytes verbruikt worden door netwerkactiviteit.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/unused-css-rules?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+- $\color{#FF0000}{Vermijd-enorme-netwerkpayloads-Totale-grootte-was-3.742-KiB}$
+> Netwerk payloads verminderen zodat gebruikers minder hoeven te betalen en wachten.
+
+[Bron](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
