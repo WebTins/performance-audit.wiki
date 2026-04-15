@@ -2,7 +2,13 @@
 
 ### Lighthouse test score
 
+**Mobiel**
+
 <img width="611" height="511" alt="image" src="https://github.com/user-attachments/assets/709ecc54-1619-4bb2-9fc0-0ba196474c65" />
+
+**Desktop**
+
+<img width="704" height="571" alt="image" src="https://github.com/user-attachments/assets/a58943d7-9339-4e38-8edb-c792f7be8601" />
 
 ---
 
