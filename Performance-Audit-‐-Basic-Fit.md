@@ -149,3 +149,33 @@
 - $\color{#00FF00}{JavaScript-uitvoeringstijd-0,3-s}$  
 - $\color{#00FF00}{Primaire-threadbewerkingen-minimaliseren-1,1-s}$  
 
+Er zijn wel wat verschillen tussen mobiel en desktop, bij desktop zijn er meer passed audits en heeft het ook een hogere score gekregen voor performance.
+
+---
+
+## PageSpeed Insights
+
+### Mobiel
+
+<img width="496" height="359" alt="image" src="https://github.com/user-attachments/assets/4e0c7c8e-92ef-46f7-91a5-264150631eea" />
+
+<img width="455" height="402" alt="image" src="https://github.com/user-attachments/assets/9c4dca88-eec5-4e7a-9b8b-3dd9a76c7888" />
+
+### Desktop
+
+<img width="488" height="360" alt="image" src="https://github.com/user-attachments/assets/dd984ee3-3764-40df-947e-635a07650c13" />
+
+<img width="457" height="375" alt="image" src="https://github.com/user-attachments/assets/b57fe7a0-9c84-46c9-9c7a-cafd9334a8e1" />
+
+> Er zijn grote verschillen tussen Mobiel en Desktop. Uit de resultaten is het gebleken dat Desktop veel betere performance heeft dan Mobiel.
+
+## Webpage Test
+
+https://github.com/user-attachments/assets/85dd7ac7-7819-46f0-b229-7345db3f8c46
+
+- Het is mij opgevallen dat afbeeldingen de meeste tijd kost met het inladen.
+- Sommige fonts hebben wat extra meer tijd nodig om te laden.
+- JavaScript heeft ook soms wat tijd nodig om te laden
+
+
+
