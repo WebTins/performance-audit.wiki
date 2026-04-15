@@ -76,6 +76,8 @@
 
 - $\color{#00FF00}{DOM-grootte-optimaliseren}$
 
+---
+
 - $\color{#00FF00}{Gedupliceerd-JavaScript}$
 
 - $\color{#00FF00}{Lettertypeweergave}$
@@ -128,3 +130,22 @@
 > Netwerk payloads verminderen zodat gebruikers minder hoeven te betalen en wachten.
 
 [Bron](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight?utm_source=lighthouse&utm_medium=devtools&hl=nl) om dit te kunnen verhelpen.
+
+---
+
+### Passed Audits
+
+- $\color{#00FF00}{Vertraging van documentverzoek}$
+- $\color{#00FF00}{Vertraging-van-documentverzoek}$  
+- $\color{#00FF00}{DOM-grootte-optimaliseren}$  
+- $\color{#00FF00}{Gedupliceerd-JavaScript}$  
+- $\color{#00FF00}{Lettertypeweergave}$  
+- $\color{#00FF00}{Gedwongen-dynamische-aanpassing}$  
+
+- $\color{#00FF00}{Moderne-HTTP}$  
+- $\color{#00FF00}{Kijkvenster-optimaliseren-voor-mobiel}$  
+- $\color{#00FF00}{Verklein-de-css}$  
+- $\color{#00FF00}{Verklein-JavaScript}$  
+- $\color{#00FF00}{JavaScript-uitvoeringstijd-0,3-s}$  
+- $\color{#00FF00}{Primaire-threadbewerkingen-minimaliseren-1,1-s}$  
+
